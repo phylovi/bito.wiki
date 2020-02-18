@@ -18,10 +18,9 @@ You do not need to pick up some huge C++ programming tome.
 
 I have watched most of these, and they are really good.
 
-* Both of the Arthur O'Dwyer talks are great
+* All of the Arthur O'Dwyer talks are great (though type erasure is least important and should come last)
 * The move semantics talks are good (if quite detailed)
 * The C++ code smells talk is very recommended and entertaining
-* We do use a lot of lambdas, though I haven't watched that talk
 
 ### Scott Meyers talks
 
