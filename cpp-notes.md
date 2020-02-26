@@ -2,10 +2,15 @@
 
 Let's keep everything as simple as possible, with simple inheritance hierarchies and clear interfaces.
 
-Set up your development environment to provide detailed errors and warnings.
-This can teach you a ton about the language as you code.
+
+### Development environment
+
+Set up your development environment to provide detailed errors and warnings-- this will teach you a lot about the language as you cod.
+
 I strive to satisfy clang-tidy as per the associated `.clang-tidy` file but you will see that I'm not all the way there.
-I use vim + ALE + clangd + clang-tidy.
+I use vim + [ALE](https://github.com/dense-analysis/ale) + clangd + clang-tidy.
+Sane people will use an IDE.
+
 
 ### Books
 
@@ -29,5 +34,5 @@ I have watched most of these, and they are really good.
 
 ### Other talks
 
-* [Sean Parent's C++ Seasoning](https://www.youtube.com/watch?v=W2tWOdzgXHA) talk is a classic. I've listened to a few other talks on the [Sean Parent playlist](https://www.youtube.com/playlist?list=PL6aMetZBFXsxN5rLng0Ptd6yAkxi4Zf-t).
+* [Sean Parent's C++ Seasoning](https://www.youtube.com/watch?v=W2tWOdzgXHA) talk is a classic. I've listened to a few other talks on the [Sean Parent playlist](https://www.youtube.com/playlist?list=PL6aMetZBFXsxN5rLng0Ptd6yAkxi4Zf-t) and they are all worthwhile.
 * Matt Godbolt's [talk about compilers](https://www.youtube.com/watch?v=w0sz5WbS5AM) should convince you that you don't have to worry about optimizing little things in your code and should focus on clarity and larger structure
