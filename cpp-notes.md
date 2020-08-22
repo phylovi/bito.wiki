@@ -26,6 +26,7 @@ I have watched most of these, and they are really good.
 * All of the Arthur O'Dwyer talks are great (though type erasure is least important and should come last)
 * The move semantics talks are good (if quite detailed)
 * The C++ code smells talk is very recommended and entertaining
+* [here is the key several minutes of the "Const as a promise" talk](https://youtu.be/NZtr93iL3R0?t=1592)
 
 ### Scott Meyers talks
 
