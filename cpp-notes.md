@@ -19,7 +19,13 @@ You do not need to pick up some huge C++ programming tome.
 * Stroustroup's [A tour of modern C++](http://www.stroustrup.com/Tour.html) is small and quite lovely. 
 * Martin's [Clean Code](https://www.goodreads.com/book/show/3735293-clean-code) has a lot of thought-provoking information. However, you can get a lot of the main points (as well as some some things that I also disagree with) by reading [this review](https://henrikwarne.com/2015/01/03/book-review-clean-code/). 
 
-### [cppcon 2019 back to basics talks](https://www.youtube.com/watch?v=iz5Qx18H6lg&list=PL5qoVlA-tv09ykIIPHP9N6vgJaFPnYWCa) 
+### Cppcon back to basics talks
+
+These are really great!
+
+Herb Sutter [did a 2014 talk](https://www.youtube.com/watch?v=xnqTKD8uD64) where he lays out the C++ core guidelines for using pointers and references. That's really valuable. (We don't use his "always use auto even if you want to specify a type" idiom.)
+
+#### [cppcon 2019 back to basics talks](https://www.youtube.com/watch?v=iz5Qx18H6lg&list=PL5qoVlA-tv09ykIIPHP9N6vgJaFPnYWCa) 
 
 I have watched most of these, and they are really good.
 
